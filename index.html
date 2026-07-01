@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"rel="stylesheet"/>
+    <script src="http://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css">
+    <style>
+         body
+        {
+            margin: 0;
+        }
+        #containerSlider
+        {
+            margin: auto;
+            width: 90%;
+            text-align: center;
+            padding-top: 100px;
+            box-sizing: border-box;
+        }
+        #containerSlider img
+        {
+            width: 100%;
+            height: 140%;
+            text-align: center;
+            align-content: center;
+        }
+        @media(max-width: 732px)
+        {
+            #containerSlider img
+            {
+                height: 12em;
+            }
+        }
+        @media(max-width: 500px)
+        {
+            #containerSlider img
+            {
+                height: 10em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <section>
+            <!-- MAIN CONTAINER -->
+            <div id="container">
+
+    <!-- LOGO -->
+    <div class="logo">
+        <a href="index.html">Homecor<span>Fashion</span></a>
+    </div>
+
+    <!-- NAV LINKS -->
+    <div class="nav-links">
+        <a href="menshoes.html">MEN SHOES</a>
+        <a href="ladiesshoes.html">LADIES SHOES</a>
+        <a href="watches.html">WATCHES</a>
+    </div>
+
+    <!-- SEARCH BAR -->
+    <div class="search-box">
+        <input type="text" placeholder="Search products...">
+    </div>
+
+    <!-- ICONS -->
+    <div class="icons">
+
+        <!-- LOGIN SVG -->
+        <a href="profile.php" class="icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#088178" viewBox="0 0 24 24">
+                <path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/>
+            </svg>
+        </a>
+
+        <!-- CART SVG -->
+        <a href="cart.html" class="icon cart">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#088178" viewBox="0 0 24 24">
+                <path d="M7 4h-2l-1 2h2l3.6 7.6-1.3 2.4c-.2.3-.3.7-.3 1 0 1.1.9 2 2 2h10v-2h-9.4c-.1 0-.2-.1-.2-.2l.03-.12 1-1.8h7.6c.8 0 1.5-.5 1.8-1.2l3-7c.1-.2.1-.3.1-.5 0-.6-.4-1-1-1h-14.3l-.9-2z"/>
+            </svg>
+            <span id="cart-count">0</span>
+        </a>
+    </div>
+
+</div>
+        </section>
+    </header>
+    <!-- SLIDER SECTION -->
+    <section>
+        <div id="containerSlider">
+            <div id="slidingImage"> <img src="img/img1.png" alt="image1"> </div>
+            <div id="slidingImage"> <img src="img/img2.png" alt="image2"> </div>
+            <div id="slidingImage"> <img src="img/img3.png" alt="image3"> </div>
+            <div id="slidingImage"> <img src="img/img4.png" alt="image4"> </div>
+            <div id="slidingImage"> <img src="img/BANER 3.png" alt="image4"> </div>
+        </div>
+</section>
+<br>
+<br>
+<!-- ITEM LIST SECTION -->
+<section id="product1" class="section-p1">
+
+        <h1> fashion items of men & women </h1>
+         <div>
+            <img src="img/BANNER 1.png" style="height: inherit; width: 100%;">
+        </div>
+        <br>
+        <h2> Clothing for men and women </h2>
+        <br>
+        <br>
+
+            <div class="pro-container">
+                <div class="pro" onclick="window.location.href='./product details/item1.html';">
+                    <img src="./img/img6.jpg" alt="">
+                    <div class="des">
+                        <span>ZARA</span>
+                        <h5>COTTON - LINEN SHIRT</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,299</h4>
+                    </div>
+                     <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item2.html';">
+                    <img src="./img/img7.jpg" alt="">
+                    <div class="des">
+                        <span>ZARA</span>
+                        <h5>LEAF PRINT SHIRT</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,099</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item3.html';">
+                    <img src="./img/img8.jpg" alt="">
+                    <div class="des">
+                        <span>ADIDAS</span>
+                        <h5>CHECKED LINE COTTON SHIRT</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹2,499</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item4.html';">
+                    <img src="./img/img9.jpg" alt="">
+                    <div class="des">
+                        <span>PARALLEL</span>
+                        <h5>WASHED HOODED TROUSER  </h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,999</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item5.html';">
+                    <img src="./img/img10.jpg" alt="">
+                    <div class="des">
+                        <span>AJIO</span>
+                        <h5>MEN'S T-SHIRT </h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹799</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item6.html';">
+                    <img src="./img/img11.jpg" alt="">
+                    <div class="des">
+                        <span>H&M</span>
+                        <h5>NAVY SHIRT FOR MEN'S</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹599</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item7.html';">
+                    <img src="./img/img12.jpg" alt="">
+                    <div class="des">
+                        <span>ZARA</span>
+                        <h5>TEXTURED SHIRT</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹499</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item8.html';">
+                    <img src="./img/img13.jpg" alt="">
+                    <div class="des">
+                        <span>ASOS</span>
+                        <h5>MEN TWILL CARGO PANTS</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,299</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item9.html';">
+                    <img src="./img/img20.jpg" alt="">
+                    <div class="des">
+                        <span>ADADIS</span>
+                        <h5>NECK TEXTURED T-SHIRT</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹899</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item10.html';">
+                    <img src="./img/img21.jpg" alt="">
+                    <div class="des">
+                        <span>NICK</span>
+                        <h5>Men shirt design</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹399</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item11.html';">
+                    <img src="./img/img14.webp" alt="">
+                    <div class="des">
+                        <span>RAHIT</span>
+                        <h5>CREAM PRINTED CASUAL THREE-QUARTER</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹2,399</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item12.html';">
+                    <img src="./img/img17.webp" alt="">
+                    <div class="des">
+                        <span>AJIO</span>
+                        <h5>BLACK KURTI-BOTTOM COMBO SET</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹3,399</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item13.html';">
+                    <img src="./img/img18.jpg" alt="">
+                    <div class="des">
+                        <span>BIBA</span>
+                        <h5>GREEN GEORGETTE FESTIVE TIERED ANARKALI</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹5,397</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item14.html';">
+                    <img src="./img/img19.webp" alt="">
+                    <div class="des">
+                        <span>AJIO</span>
+                        <h5>NAVY BLUE DRESS FOR WOMAN</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,799</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item15.html';">
+                    <img src="./img/img22.webp" alt="">
+                    <div class="des">
+                        <span>BIBA</span>
+                        <h5>MICHAEL KORS PRINTED JACKET</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹2,131</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item16.html';">
+                    <img src="./img/img23.webp" alt="">
+                    <div class="des">
+                        <span>BEGUMSAAB</span>
+                        <h5>RAJ BARI AMAL SUMMER PRINTED SHIRT</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹2,199</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item17.html';">
+                    <img src="./img/img16.webp" alt="">
+                    <div class="des">
+                        <span>LIFESTYLE</span>
+                        <h5>RED PRINTED FULL LENGTH FROCK</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹7,599</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item18.html';">
+                    <img src="./img/img15.webp" alt="">
+                    <div class="des">
+                        <span>NYKAA</span>
+                        <h5>LATEST WHITENSTRIGHT SHUIT SETS FROM NYKAA</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,999</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item19.html';">
+                    <img src="./img/img26.webp" alt="">
+                    <div class="des">
+                        <span>BIBA</span>
+                        <h5> BIBA BLACK ETHNIC MOTIFS MAXI DRESS </h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹2,399</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item20.html';">
+                    <img src="./img/img27.webp" alt="">
+                    <div class="des">
+                        <span>NYRIKA</span>
+                        <h5>BLUE KUTRA SUIT SETS FOR WOMEN BY NYRIKA</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹2,144</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item21.html';">
+                    <img src="./img/img28.jpg" alt="">
+                    <div class="des">
+                        <span>AJIO</span>
+                        <h5>PURPAL KURTA SUIT SETA FOR WOMEN BY AJIO</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,599</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item22.html';">
+                    <img src="./img/img29.jpg" alt="">
+                    <div class="des">
+                        <span>RAHIT</span>
+                        <h5>ETHNIC WARE KURTAS SETS FOR WOMEN BY RAHIT</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹2,199</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item23.html';">
+                    <img src="./img/img31.jpg" alt="">
+                    <div class="des">
+                        <span>LIFESTYLE</span>
+                        <h5>WOMEN'S MUSTARD COTTON BLEND PRINTED KURTA </h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,299</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item24.html';">
+                    <img src="./img/img32.webp" alt="">
+                    <div class="des">
+                        <span>BIBA</span>
+                        <h5>PINK PRINTED KURTAS FOR WOMEN BY BIBA</h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,099</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+                <div class="pro" onclick="window.location.href='./product details/item25.html';">
+                    <img src="./img/img33.webp" alt="">
+                    <div class="des">
+                        <span>SHOPPERS</span>
+                        <h5>MINT COTTOON STRAIGHT KURTA FOR WOMEN </h5>
+                        <div class="star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>    
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <h4>₹1,599</h4>
+                    </div>
+                    <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+                </div>
+
+            </div>
+                
+            
+           
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <div>
+            <img src="img/baner 2.png" style="height: inherit; width: 100%;">
+        </div>
+        <br>
+        <br>
+
+
+          <h2> Accessories for men and women </h2>
+        <br>
+        <br>
+        <br>
+          <div class="pro-container">
+            <div class="pro" onclick="window.location.href='product details/item26.html';">
+                <img src="img/img item/img6.jpg" alt="">
+                <div class="des">
+                    <span>MAX WOMEN</span>
+                    <h5>WOMEN PRINTED TOTE BAG </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,499</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item27.html';">
+                <img src="img/img item/img11.webp" alt="">
+                <div class="des">
+                    <span>BOULT</span>
+                    <h5>BOULT AUDIO ASTRA QUAD</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹650</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item28.html';">
+                <img src="img/img item/img5.jpg" alt="">
+                <div class="des">
+                    <span>APPLE</span>
+                    <h5>APPLE AIRPODS MAX WIRELESS</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹59,999</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item29.html';">
+                <img src="img/img item/img38.webp" alt="">
+                <div class="des">
+                    <span>JAGUAR</span>
+                    <h5>KASTNER STYLISH BELT</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,099</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item30.html';">
+                <img src="img/img item/img39.webp" alt="">
+                <div class="des">
+                    <span>AJIO</span>
+                    <h5>BROWN BELTS FOR MEN </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹399</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item31.html';">
+                <img src="img/img item/img9.jpg" alt="">
+                <div class="des">
+                    <span>MAX FASHION</span>
+                    <h5>EMBROIDERED BASEBALL CAP</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,200</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item32.html';">
+                <img src="img/img item/img18.webp" alt="">
+                <div class="des">
+                    <span>GOBOULT</span>
+                    <h5>PRYO ROTATING BEZEL WATCH</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹2,199</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item33.html';">
+                <img src="img/img item/img2.webp" alt="">
+                <div class="des">
+                    <span>GOOGLE</span>
+                    <h5>GOOGLE PIXEL 8A</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹36,299</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item34.html';">
+                <img src="img/img item/img12.webp" alt="">
+                <div class="des">
+                    <span>BOULT</span>
+                    <h5>WIRELESS BLUETOOTH HEADPHONS</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹2,299</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item35.html';">
+                <img src="img/img item/img13d.webp" alt="">
+                <div class="des">
+                    <span>BOAT</span>
+                    <h5>MINI HOME BLUETOOTH SPEAKER </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹599</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item36.html';">
+                <img src="img/img item/img14d.webp" alt="">
+                <div class="des">
+                    <span>FIREBOALT</span>
+                    <h5>MINI HOME BLUETOOTH SPEAKER</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹899</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item37.html';">
+                <img src="img/img item/img23.webp" alt="">
+                <div class="des">
+                    <span>BOAT</span>
+                    <h5>20,000 WHAT POWERBANK LONGLIFE</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,299</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item38.html';">
+                <img src="img/img item/img16d.webp" alt="">
+                <div class="des">
+                    <span>BOULT</span>
+                    <h5>WIRELESS NECKBAND BLUETOOTH BT CALLING</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,599</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro"  onclick="window.location.href='product details/item39.html';">
+                <img src="img/img item/img17d.webp" alt="">
+                <div class="des">
+                    <span>NOISE</span>
+                    <h5>COLOR FIT 4 BLUETOOTH WATCH</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹2,099</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item40.html';">
+                <img src="img/img item/img10.jpg" alt="">
+                <div class="des">
+                    <span>ZARA</span>
+                    <h5>COTTON PRINTED HAKYI</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹299</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item41.html';">
+                <img src="img/img item/img19.webp" alt="">
+                <div class="des">
+                    <span>NOISE</span>
+                    <h5>BT CALLING BLUETOOTH WHATCH</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,899</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item42.html';">
+                <img src="img/img item/img20.webp" alt="">
+                <div class="des">
+                    <span>FIREBOALT</span>
+                    <h5>BIG SOUNG BOX BY FIREBOALT</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,999</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item43.html';">
+                <img src="img/img item/img21.webp" alt="">
+                <div class="des">
+                    <span>SONY</span>
+                    <h5>HOME THATHER LOUD SPEAKER</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹2,299</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item44.html';">
+                <img src="img/img item/img22.webp" alt="">
+                <div class="des">
+                    <span>BOULT</span>
+                    <h5>POWER BANK FROM BOULT </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,200</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item45.html';">
+                <img src="img/img item/img15d.webp" alt="">
+                <div class="des">
+                    <span>BOAT</span>
+                    <h5>WIRELESS NECKNAND BLUETOOTH</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,199</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item46.html';">
+                <img src="img/img item/img24.webp" alt="">
+                <div class="des">
+                    <span>BOAT</span>
+                    <h5>BOAT TAG TRACKER</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹2,299</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item47.html';">
+                <img src="img/img item/img7.jpg" alt="">
+                <div class="des">
+                    <span>ZARA</span>
+                    <h5>COTTON HAND BAG FOR WOMEN</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,199</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item48.html';">
+                <img src="img/img item/img25.webp" alt="">
+                <div class="des">
+                    <span>APPLE</span>
+                    <h5>I PHONE 15 </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹54,999</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item49.html';">
+                <img src="img/img item/img26.webp" alt="">
+                <div class="des">
+                    <span>APPLE</span>
+                    <h5>I PHONE 16 </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹64,999</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item50.html';">
+                <img src="img/img item/img27.webp" alt="">
+                <div class="des">
+                    <span>SAMSANG</span>
+                    <h5>GALAXY S25 PLUS</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹55,999</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item51.html';">
+                <img src="img/img item/img28.webp" alt="">
+                <div class="des">
+                    <span>UBON</span>
+                    <h5> WIREED EARPHONE</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹299</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item52.html';">
+                <img src="img/img item/img29.webp" alt="">
+                <div class="des">
+                    <span>BOALT</span>
+                    <h5>BLUETTOPTH EARPHONE</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹599</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item53.html';">
+                <img src="img/img item/img30.webp" alt="">
+                <div class="des">
+                    <span>ZEBRONIC</span>
+                    <h5>KEYBOARD MOUSE COMBO</h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,400</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item54.html';">
+                <img src="img/img item/img31.webp" alt="">
+                <div class="des">
+                    <span>SANDISK</span>
+                    <h5>128GB PENDRIVE </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹2,000</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item55.html';">
+                <img src="img/img item/img32.webp" alt="">
+                <div class="des">
+                    <span>BAJAJ</span>
+                    <h5>BAJAJ IRON NON STICKY </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,599</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item56.html';">
+                <img src="img/img item/img33.webp" alt="">
+                <div class="des">
+                    <span>NOISE</span>
+                    <h5>NECKBAND WIRELESS BLUETOOTH </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,299</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item57.html';">
+                <img src="img/img item/img34.webp" alt="">
+                <div class="des">
+                    <span>BOAT</span>
+                    <h5>BUDS PRO </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹1,799</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item58.html';">
+                <img src="img/img item/img35.webp" alt="">
+                <div class="des">
+                    <span>USHA</span>
+                    <h5>ICHEF SMART AIR FRYER </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹4,299</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item59.html';">
+                <img src="img/img item/img36.webp" alt="">
+                <div class="des">
+                    <span>VIVO</span>
+                    <h5>VIVO T3X </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹14,599</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+            <div class="pro" onclick="window.location.href='product details/item60.html';">
+                <img src="img/img item/img37.webp" alt="">
+                <div class="des">
+                    <span>ZEBRONIC</span>
+                    <h5>EARPHONE </h5>
+                    <div class="star">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>    
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <h4>₹499</h4>
+                </div>
+                <a href="#"><i class="ri-shopping-cart-line cart"></i></a>
+            </div>
+        </div>  
+        <br>
+        <br>
+        <br>    
+</section>
+ <footer>
+        <section>    
+            <div id="containerFooter">
+                
+                <div id="webFooter">
+                    <h3> online store </h3>
+                    <p> men clothing </p>
+                    <p> women clothing </p>
+                    <p> men accessories </p>
+                    <p> women accessories </p>
+                </div>
+                <div id="webFooter">
+                    <h3> helpful link </h3>
+                    <p> home </p>
+                    <p> about </p>
+                    <p> contact </p>
+                </div>
+                <div id="webFooter">
+                    <h3> partners </h3>
+                    <p> zara </p>
+                    <p> pantaloons </p>
+                    <p> levis </p>
+                    <p> ucb </p>
+                    <p> + many more </p>
+                </div>
+                <div id="webFooter">
+                    <h3> address </h3>
+                    <p> Champanagar </p>
+                    <p>  Bhagalpur </p>
+                    <p> Bihar </p>
+                    <p> INDIA </p>
+                </div>
+            </div>
+            <div id="credit"><a href=""> © FARHA NAAZ  </a> &nbsp&nbsp&nbsp | &nbsp&nbsp&nbsp <a href="https://www.linkedin.com/in/gyanendra-thakur-9b5203370?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"> © GYANENDRA THAKUR </a></div>
+        </section>
+
+    </footer>
+</body>
+<script>
+fetch("getuser.php")
+.then(response => response.text())
+.then(user => {
+
+if(user){
+
+document.getElementById("loginbtn").innerHTML = user;
+
+}
+
+});
+</script>
+<!-- SLIDER  SCRIPT SECTION -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script>
+        $(document).ready(function()
+        {
+        $('#containerSlider').slick({
+            dots: true,
+            infinite: true,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 2000,
+            });
+        });
+    </script>
+    <script>
+        function updateCartCount() {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    const countElement = document.getElementById("cart-count");
+    if (countElement) {
+        countElement.innerText = cart.length;   // count items not quantity
+    }
+}
+document.addEventListener("DOMContentLoaded", updateCartCount);
+    </script>
+</html>
